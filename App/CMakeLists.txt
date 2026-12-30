@@ -26,6 +26,7 @@ target_sources(App INTERFACE
     app/generic.c
     app/main.c
     app/menu.c
+    app/roger.c
     app/scanner.c
     audio.c
     bitmaps.c

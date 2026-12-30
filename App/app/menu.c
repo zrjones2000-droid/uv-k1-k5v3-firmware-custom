@@ -30,6 +30,7 @@
 #ifdef ENABLE_FEAT_F4HWN_FULL_WATCH
     #include "app/action.h"
 #endif
+#include "app/roger.h"
 #include "app/menu.h"
 #ifdef ENABLE_FEAT_F4HWN_RXTX_LOG
     #include "app/rxtx_log.h"
@@ -2178,6 +2179,10 @@ static void MENU_Key_MENU(const bool bKeyPressed, const bool bKeyHeld)
         }
         else
         {
+            // Confirming Roger > CUSTOM opens the beep editor
+            if (m == MENU_ROGER && gSubMenuSelection == ROGER_MODE_CUSTOM)
+                APP_RunRogerEditor();
+
             gFlagAcceptSetting = true;
             gIsInSubMenu       = false;
         }

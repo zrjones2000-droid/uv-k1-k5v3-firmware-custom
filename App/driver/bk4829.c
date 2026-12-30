@@ -18,6 +18,7 @@
 #include <stdint.h>
 #include <stdio.h>
 
+#include "../app/roger.h"
 #include "settings.h"
 #include "misc.h"
 
@@ -1837,6 +1838,8 @@ void BK4819_PlayRoger(BK4819_FilterBandwidth_t Bandwidth)
         BK4819_PlayRogerNormal(Bandwidth);
     } else if (gEeprom.ROGER == ROGER_MODE_MDC) {
         BK4819_PlayRogerMDC();
+    } else if (gEeprom.ROGER == ROGER_MODE_CUSTOM) {
+        ROGER_PlayOnAir(Bandwidth);
     }
 }
 

@@ -205,11 +205,12 @@ const char gSubMenu_SET_SAV[][7] FW_ASSET =
 };
 #endif
 
-const char gSubMenu_ROGER[][6] FW_ASSET =
+const char gSubMenu_ROGER[][7] FW_ASSET =
 {
     "OFF",
     "ROGER",
-    "MDC"
+    "MDC",
+    "CUSTOM"
 };
 
 const char gSubMenu_RESET[][4] FW_ASSET =
